@@ -1,5 +1,5 @@
-* Meeting duration: 11h-12h
-* Participants present: All
+Meeting duration: 11h-12h <br/>
+Participants present: All
 
 In this meeting, we discussed about the organizational details:
 
