@@ -1,4 +1,4 @@
-Meeting minutes: 60
+Meeting minutes: 60 <br/>
 Participants: all
 
 What has been done this week:
