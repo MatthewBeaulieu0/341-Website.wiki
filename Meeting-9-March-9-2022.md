@@ -1,4 +1,4 @@
-Meeting minutes: 1 hour </br>
+Meeting minutes: 1 hour <br/>
 Participants: frontend
 
 What has been done this meeting:
